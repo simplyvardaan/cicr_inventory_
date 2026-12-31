@@ -72,21 +72,21 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-[#070510] text-slate-900 dark:text-slate-100 py-10 px-4 sm:px-6 lg:px-8 selection:bg-purple-600 selection:text-white">
-      <div className="max-w-4xl mx-auto space-y-8 animate-in fade-in duration-300">
+    <div className="min-h-screen bg-slate-50 dark:bg-[#070510] text-slate-900 dark:text-slate-100 py-6 sm:py-10 px-4 sm:px-6 lg:px-8 selection:bg-purple-600 selection:text-white">
+      <div className="max-w-4xl mx-auto space-y-6 sm:space-y-8 animate-in fade-in duration-300">
         {/* Navigation Bar */}
-        <div className="flex items-center justify-between pb-6 border-b border-slate-200 dark:border-zinc-800">
+        <div className="flex flex-wrap items-center justify-between gap-3 sm:gap-4 pb-5 border-b border-slate-200 dark:border-zinc-800">
           <button
             type="button"
             onClick={handleBack}
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white dark:bg-[#120d22] border border-slate-200 dark:border-zinc-800 text-slate-700 dark:text-zinc-300 hover:text-purple-600 dark:hover:text-purple-400 text-xs font-bold shadow-sm transition-all cursor-pointer hover:shadow active:scale-95"
+            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white dark:bg-[#120d22] border border-slate-200 dark:border-zinc-800 text-slate-700 dark:text-zinc-300 hover:text-purple-600 dark:hover:text-purple-400 text-xs font-bold shadow-sm transition-all cursor-pointer hover:shadow active:scale-95 shrink-0 whitespace-nowrap"
           >
-            <ArrowLeft className="w-4 h-4" />
+            <ArrowLeft className="w-4 h-4 shrink-0" />
             <span>Return to CICR Vault</span>
           </button>
 
-          <div className="flex items-center gap-2">
-            <span className="text-[11px] font-mono font-medium text-slate-500 dark:text-zinc-500">
+          <div className="flex items-center sm:ml-auto">
+            <span className="text-[11px] font-mono font-medium text-slate-500 dark:text-zinc-500 whitespace-nowrap">
               Effective Date: November 2026
             </span>
           </div>
@@ -125,29 +125,29 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({
               </button>
             </div>
           ) : (
-            <div className="inline-flex p-1 bg-slate-200/80 dark:bg-zinc-900 rounded-2xl border border-slate-300 dark:border-zinc-800 mt-4">
+            <div className="inline-flex max-w-full flex-wrap justify-center p-1 bg-slate-200/80 dark:bg-zinc-900 rounded-2xl border border-slate-300 dark:border-zinc-800 mt-4">
               <button
                 type="button"
                 onClick={() => handleTabChange('privacy')}
-                className={`flex items-center gap-2 px-5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                className={`flex items-center gap-2 px-4 sm:px-5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                   activeTab === 'privacy'
                     ? 'bg-white dark:bg-purple-600 text-slate-900 dark:text-white shadow-md'
                     : 'text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
-                <ShieldCheck className="w-4 h-4" />
+                <ShieldCheck className="w-4 h-4 shrink-0" />
                 <span>Privacy Policy</span>
               </button>
               <button
                 type="button"
                 onClick={() => handleTabChange('terms')}
-                className={`flex items-center gap-2 px-5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                className={`flex items-center gap-2 px-4 sm:px-5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
                   activeTab === 'terms'
                     ? 'bg-white dark:bg-purple-600 text-slate-900 dark:text-white shadow-md'
                     : 'text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
-                <FileText className="w-4 h-4" />
+                <FileText className="w-4 h-4 shrink-0" />
                 <span>Terms of Service</span>
               </button>
             </div>
