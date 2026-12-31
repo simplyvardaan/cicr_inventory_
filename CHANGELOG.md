@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ***
 
+## [2.18.60] : 2026-11-10
+
+### Legal Center Mobile Header Spacing
+* **Privacy & Terms Navigation Bar ([`src/components/legal/PrivacyPolicy.tsx`](src/components/legal/PrivacyPolicy.tsx))**:
+  * Added responsive wrapping (`flex-wrap`), explicit horizontal/vertical spacing (`gap-3 sm:gap-4`), and single-line `shrink-0 whitespace-nowrap` controls in the Legal Center header so the return button and effective date never collide on narrow mobile viewports.
+
+***
+
 ## [2.18.59] : 2026-11-10
 
 ### Mobile Sidebar Navigation & Responsive Header Alignment
